@@ -4,9 +4,9 @@ while IFS=$'\t' read -r target sha mode parts; do
   [ -z "$target" ] && continue
   mkdir -p "$(dirname "$target")"
   if [ "$mode" = "gz" ]; then
-    cat $parts | base64 -d | gunzip > "$target"
+    cat $parts | gunzip > "$target"
   else
-    cat $parts | base64 -d > "$target"
+    cat $parts > "$target"
   fi
   got=$(sha1sum "$target" | cut -d' ' -f1)
   if [ "$got" != "$sha" ]; then
