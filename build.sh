@@ -3,10 +3,18 @@ set -euo pipefail
 while IFS=$'\t' read -r target sha mode parts; do
   [ -z "$target" ] && continue
   mkdir -p "$(dirname "$target")"
+  : > .assemble.tmp
+  for p in $parts; do
+    case "$p" in
+      *.q[0-9]*) base64 -d "$p" >> .assemble.tmp ;;
+      *) cat "$p" >> .assemble.tmp ;;
+    esac
+  done
   if [ "$mode" = "gz" ]; then
-    cat $parts | gunzip > "$target"
+    gunzip -c .assemble.tmp > "$target"
+    rm -f .assemble.tmp
   else
-    cat $parts > "$target"
+    mv .assemble.tmp "$target"
   fi
   got=$(sha1sum "$target" | cut -d' ' -f1)
   if [ "$got" != "$sha" ]; then
