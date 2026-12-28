@@ -1,9 +1,13 @@
 #!/usr/bin/env bash
 set -euo pipefail
-while IFS=$'\t' read -r target sha parts; do
+while IFS=$'\t' read -r target sha mode parts; do
   [ -z "$target" ] && continue
   mkdir -p "$(dirname "$target")"
-  cat $parts | base64 -d > "$target"
+  if [ "$mode" = "gz" ]; then
+    cat $parts | base64 -d | gunzip > "$target"
+  else
+    cat $parts | base64 -d > "$target"
+  fi
   got=$(sha1sum "$target" | cut -d' ' -f1)
   if [ "$got" != "$sha" ]; then
     echo "sha1 mismatch for $target: $got != $sha" >&2
