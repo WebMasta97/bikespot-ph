@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en-PH" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bikespot PH | Bike shop in Kapitolyo, Pasig</title>
+<meta name="description" content="Bikes, parts, custom builds and service in Kapitolyo, Pasig. Open daily, 9am to 7pm. Message us on Messenger.">
+<link rel="canonical" href="https://bikespot.ph/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bikespot PH">
+<meta property="og:title" content="Bikespot PH | Your one-stop shop for everything cycling">
+<meta property="og:description" content="Bikes, parts, custom builds and service in Kapitolyo, Pasig. Open daily, 9am to 7pm.">
+<meta property="og:url" content="https://bikespot.ph/">
+<meta property="og:image" content="https://bikespot.ph/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_PH">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Bikespot PH | Your one-stop shop for everything cycling">
+<meta name="twitter:description" content="Bikes, parts, custom builds and service in Kapitolyo, Pasig. Open daily, 9am to 7pm.">
+<meta name="twitter:image" content="https://bikespot.ph/assets/og.png">
+<meta name="theme-color" content="#F2EFE9">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/anton-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/barlow-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.replace('no-js', 'js');</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BikeStore",
+      "@id": "https://bikespot.ph/#store",
+      "name": "Bikespot PH",
+      "description": "Bike shop in Kapitolyo, Pasig: bikes, parts, custom builds, servicing, bike fits and apparel.",
+      "url": "https://bikespot.ph/",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "7 Sta. Teresita Street",
+        "addressLocality": "Kapitolyo, Pasig City",
+        "addressRegion": "Metro Manila",
+        "postalCode": "1600",
+        "addressCountry": "PH"
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+          "opens": "09:00",
+          "closes": "19:00"
+        }
+      ],
+      "priceRange": "$$",
+      "sameAs": [
+        "https://www.facebook.com/thebikespotph/",
+        "https://www.instagram.com/bikespotph/",
+        "https://www.tiktok.com/@bikespotph"
+      ],
+      "areaServed": [
+        { "@type": "AdministrativeArea", "name": "Metro Manila" },
+        { "@type": "Country", "name": "Philippines" }
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://bikespot.ph/#website",
+      "url": "https://bikespot.ph/",
+      "name": "Bikespot PH",
+      "inLanguage": "en-PH",
+      "publisher": { "@id": "https://bikespot.ph/#store" }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://bikespot.ph/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Where is Bikespot PH?",
+          "acceptedAnswer": { "@type": "Answer", "text": "7 Sta. Teresita Street, Kapitolyo, Pasig City, 1600." }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I get a price?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Message us with the model and size. Prices change with each monthly catalog." }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you build custom bikes?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. Custom builds, built bikes, servicing, bike fits and apparel." }
+        },
+        {
+          "@type": "Question",
+          "name": "Shipping and instalments?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Ask us when you message. We arrange courier shipping and Lalamove in Metro Manila, and credit-card instalments." }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="topbar" id="site-header">
+  <div class="container topbar-inner">
+    <a class="brand" href="#top" aria-label="Bikesp
